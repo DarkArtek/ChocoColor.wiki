@@ -5,6 +5,7 @@ Eseguite il file exe o il file jar compilato con due parametri. Il primo sarà i
 <code>
 choco-color.exe "Desert Yellow" "Ash Gray"
 </code>
+<br />
 <code>
 java -jar choco-color.jar "Desert Yellow" "Ash Gray" 
 </code>
