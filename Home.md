@@ -14,10 +14,10 @@ Eseguite il file exe o il file jar compilato con due parametri. Il primo sarà i
 <img src="https://ffxivita.it/wp-content/uploads/2020/05/eba23a64.png" align="left">
 
 ```bash
-choco-color.exe "Desert Yellow" "Ash Gray"
+choco-color.exe "Desert Yellow" "Dalamud Red"
 ```
 ```bash
-java -jar choco-color.jar "Desert Yellow" "Ash Gray"
+java -jar choco-color.jar "Desert Yellow" "Dalamud Red"
 ``` 
 
 ### Release
